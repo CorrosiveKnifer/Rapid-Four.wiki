@@ -1,9 +1,3 @@
-Welcome to the Rapid-Three wiki!
+You see lads, by only fapping to Hentai I’ve transcended the human capacity to become aroused to visual stimuli. The very utterance of the Japanese language is enough to make me diamonds, and things as mundane as an exceptionally curvy line for pre to force its way through the fabric of my jeans. During the day I’m a normal looking guy, but the moment I get home I dump all my notebook paper on my bed, douse myself in paint, and throw myself on the fallen leaflets pretending to be a 2D boy. My mom leaves me dinner, but 3D food disgusts me, so instead I take pictures of the food, print them out, and eat the paper. “Itadeckymass” I grumble through tears as the rough laminated paper lacerates my esophagus. My waifu is a cardboard cutout of Megumin, but last week we broke up after I told her that cardboard is actually 3D. I’m heartsick, but I’m true to who I am. I’ve been fapping the entire time you’ve been reading this actually, and the fact that you just visualized that means that I’m jacking off in your head.
 
-So my "friend" has a small penis and was wondering what exactly is the cut-off point for having a micro-penis? My friend is far too terrified to Google image search this and I can't either for entirely different reasons. I feel bad for him because my penis is extremely large and very satisfying to women and definitely works perfectly all the time, so I wanted to help him answer this question. He says that if he's at least a little above the threshold it might make him feel better.
-
-Also, who is the piece of shit Doctor that coined the term "micro-penis" and why is it even considered a medical issue? Under what circumstances would a doctor even diagnose this issue? What does that conversation sound like? Is the doctor held responsible when the patient immediately jumps out of the nearest window upon receiving this diagnosis? These are all things my friend is curious about.
-
-Thank you for reading, and again, just to be clear,my penis is huge and wonderful and I definitely am not asking this question to regain at least a shred of confidence and self-esteem. And I absolutely do not need just this one small victory to continue getting out of bed in the morning.
-
-P. S. - obviously I'm asking this for myself and despite the tone of the post it is a serious concern of mine.
+I’ve truly transcended.
